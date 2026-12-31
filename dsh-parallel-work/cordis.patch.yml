@@ -1,0 +1,4 @@
+- insert:
+    - id: parallel-work
+      name: dsh-parallel-work
+      config: {}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Parallel work",
+    "description": "Let agents in DeepSeek Harness, Claude Code, Codex, agy, and other MCP harnesses message each other as equal peers in a shared workspace room. DSH sessions join automatically. Use parallel_work_list to find peers, parallel_work_send to message one peer or broadcast, and parallel_work_inbox to read or wait for replies. DSH sessions receive peer messages automatically. Register other harnesses with the parallel-work CLI setup command and --apply. State stays in ~/.parallel-work and no subagent tree is created."
+  }
+}
